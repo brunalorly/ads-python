@@ -1,33 +1,31 @@
-# 📊 Marketing Campaign Analysis
+# 📊 Análise de Campanhas de Marketing | Python & Pandas
 
-Exploratory Data Analysis (EDA) of marketing campaigns with the objective of identifying behavioral patterns associated with customer response and generating strategic insights for decision-making.
 
-## 🎯 Project Objective
-Analyze customer behavior in marketing campaigns, evaluating:
-- Response to campaigns
-- Purchase behavior
-- Demographic and behavioral variables
-- Strategic insights for campaign optimization
+## 🎯 Objetivo
+Análise exploratória de dados de campanhas de marketing com foco em conversão, CAC e ROI, buscando identificar padrões de comportamento associados à resposta positiva dos clientes.
 
-## 🧠 Key Insights
-- Strong imbalance in campaign response (~85% non-response)
-- Age alone is not a determining factor for campaign acceptance
-- Customers with higher engagement and spending tend to respond more
-- Insights support more targeted and data-driven marketing strategies
-
-## 🛠️ Tools & Technologies
+## 🧰 Tecnologias utilizadas
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Google Colab
 
-## 📁 Dataset
-Marketing campaign dataset with customer demographics, purchase behavior, and campaign response variables.
+## 📊 Etapas da Análise
+- Limpeza e preparação dos dados
+- Análise exploratória das variáveis demográficas e comportamentais
+- Avaliação da variável resposta (Response)
+- Geração de insights estratégicos
 
-## 🚀 Next Steps
-- Build predictive models to estimate campaign response probability
-- Apply customer segmentation techniques
-- Explore feature importance for marketing optimization
+## 🔍 Principais Insights
+- Forte desbalanceamento da variável Response (~85% não responderam)
+- Idade isoladamente não é fator determinante para conversão
+- Clientes com maior relacionamento e gasto tendem a responder mais
 
-📌 *Project developed for learning and portfolio purposes.*
+## 🚀 Próximos Passos
+- Aplicação de modelos preditivos (Logistic Regression, Random Forest)
+- Feature engineering
+- Avaliação de métricas de classificação
+
+## ▶️ Notebook
+👉 [Abrir no Google Colab](LINK_DO_NOTEBOOK)
